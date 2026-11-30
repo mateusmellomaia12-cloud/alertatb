@@ -114,6 +114,8 @@ A regressão foi feita sem 2020. Com esse ano no cálculo, o R² do Brasil cai d
 | Versionamento e protótipo | Git, GitHub, Draw.io e Canva | Código, documentação e wireframes |
 | Identidade visual | Poppins, Inter e paleta roxa | Guia em [`assets/identidade-visual/`](assets/identidade-visual/) |
 
+Ferramentas de apoio: usamos assistente de IA para apoiar a programação e a revisão dos textos. As decisões do projeto, a escolha dos dados e a validação dos resultados foram feitas pela equipe.
+
 Escolhemos Python porque é o padrão para análise de dados e deixa o cálculo reproduzível, sem número copiado à mão. O site é em HTML, CSS e JavaScript puro para abrir em qualquer navegador, sem instalar nada: quem for usar só precisa do link. O Chart.js é leve e gratuito, e o GitHub Pages hospeda o site de graça direto do repositório.
 
 Como os dados chegam ao painel:

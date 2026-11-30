@@ -19,3 +19,8 @@ desktop.ini
 # Arquivos temporários do Office / Power BI
 ~$*
 *.tmp
+
+# Vídeos (pesados demais para o repositório; publicados nos Releases)
+*.mp4
+*.mov
+*.mkv

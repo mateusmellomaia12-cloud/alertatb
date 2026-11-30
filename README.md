@@ -197,7 +197,7 @@ python analysis/regressao.py
 # depois é só recarregar o web/index.html no navegador
 ```
 
-🎥 **Vídeo de demonstração (até 3 min):** _link a ser adicionado_
+🎥 **Vídeo de demonstração:** [assistir / baixar o vídeo (mp4)](https://github.com/mateusmellomaia12-cloud/alertatb/releases/download/checkpoint-2/alertatb-demonstracao-checkpoint2.mp4) · publicado no [Release do Checkpoint 2](https://github.com/mateusmellomaia12-cloud/alertatb/releases/tag/checkpoint-2)
 
 ---
 
@@ -229,7 +229,7 @@ python analysis/regressao.py
 | Etapa | Período | Entregáveis | Status |
 |---|---|---|---|
 | Checkpoint 1: Ideação | 19/10 a 30/10 | Problema, base de dados, análise exploratória, stack, wireframes | ✅ Entregue |
-| Checkpoint 2: Protótipo | 09/11 a **27/11** | Protótipo funcional, README completo, prints, vídeo de até 3 min | 🚧 Em andamento |
+| Checkpoint 2: Protótipo | 09/11 a **27/11** | Protótipo funcional, README completo, prints, vídeo de até 3 min | ✅ Entregue |
 | Banca avaliadora | **07 e 08/12/2026** | Pitch de 5 min + demonstração ao vivo | ⏳ |
 
 ---

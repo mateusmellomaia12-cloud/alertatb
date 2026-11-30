@@ -7,7 +7,7 @@
 - [x] Instruções de como executar (reproduzíveis)
 - [x] Prints do protótipo
 - [x] Tecnologias utilizadas
-- [ ] Vídeo de demonstração (máx. 3 min), com link no README — roteiro: [roteiro_video.md](roteiro_video.md)
+- [x] Vídeo de demonstração, com link no README: [vídeo (mp4)](https://github.com/mateusmellomaia12-cloud/alertatb/releases/download/checkpoint-2/alertatb-demonstracao-checkpoint2.mp4) — roteiro: [roteiro_video.md](roteiro_video.md)
 
 ## Evolução desde o Checkpoint 1
 _Registrar aqui os retornos do Professor Mentor e o que foi ajustado._

@@ -1,6 +1,6 @@
 # Como contribuir
 
-A banca avalia a **contribuição visível de todos os integrantes**. Por isso, cada pessoa deve fazer commits **com a própria conta do GitHub**.
+A banca avalia a contribuição visível de todos os integrantes. Por isso, cada pessoa deve fazer commits com a própria conta do GitHub.
 
 ## Primeira vez
 ```bash
@@ -22,7 +22,7 @@ git add .
 git commit -m "feat(web): cards de KPI da Tela 1"
 git push -u origin feat/tela1-kpis
 ```
-Depois, abra um **Pull Request** no GitHub para o `main`. Outra pessoa do grupo revisa e aprova.
+Depois, abra um Pull Request no GitHub para o `main`. Outra pessoa do grupo revisa e aprova.
 
 ## Padrão de mensagens de commit
 | Prefixo | Uso |

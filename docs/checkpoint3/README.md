@@ -1,4 +1,4 @@
-# Banca avaliadora — 07 e 08/12/2026
+# Banca avaliadora: 07 e 08/12/2026
 
 ## Pitch (máx. 5 minutos)
 - [ ] Qual o problema e por que ele importa

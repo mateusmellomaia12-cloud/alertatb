@@ -10,11 +10,7 @@
 - [x] Vídeo de demonstração, com link no README: [vídeo (mp4)](https://github.com/mateusmellomaia12-cloud/alertatb/releases/download/checkpoint-2/alertatb-demonstracao-checkpoint2.mp4) — roteiro: [roteiro_video.md](roteiro_video.md)
 
 ## Evolução desde o Checkpoint 1
-_Registrar aqui os retornos do Professor Mentor e o que foi ajustado._
-
-| Retorno recebido | O que mudamos |
-|---|---|
-| | |
+Não houve retorno formal do professor mentor sobre o Checkpoint 1 até esta entrega. As melhorias abaixo partiram da própria equipe, a partir da revisão da base e dos critérios do edital.
 
 ## O que evoluiu desde o Checkpoint 1
 - **Base conferida no TABNET:** a planilha tinha erros de digitação em 2013 e 2015 (ex.: total 85.212 → 86.212; Sudeste 36.467 → 38.467). A série agora é baixada direto do DATASUS por script, com conferência automática das somas.

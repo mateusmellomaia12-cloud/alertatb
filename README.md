@@ -188,6 +188,8 @@ python analysis/baixar_dados_abandono.py   # opcional: perfis de pacientes para 
 python analysis/regressao.py               # gera data/processed/dados_painel.json e web/js/dados.js
 ```
 
+Slides da apresentação final: [PowerPoint](docs/checkpoint3/AlertaTB_apresentacao_final.pptx) e [PDF](docs/checkpoint3/AlertaTB_apresentacao_final.pdf).
+
 Vídeo de demonstração: [assistir ou baixar (mp4)](https://github.com/mateusmellomaia12-cloud/alertatb/releases/download/checkpoint-2/alertatb-demonstracao-checkpoint2.mp4), também disponível no [release do Checkpoint 2](https://github.com/mateusmellomaia12-cloud/alertatb/releases/tag/checkpoint-2).
 
 ---
@@ -206,7 +208,7 @@ Vídeo de demonstração: [assistir ou baixar (mp4)](https://github.com/mateusme
 │   ├── edital/        # regulamento do FMU TECH Inovação
 │   ├── checkpoint1/   # entrega do Checkpoint 1
 │   ├── checkpoint2/   # checklist e roteiro do vídeo do Checkpoint 2
-│   ├── checkpoint3/   # material da banca
+│   ├── checkpoint3/   # slides e roteiro da apresentação final
 │   └── divisao_de_tarefas.md
 ├── powerbi/           # arquivos do Power BI
 ├── web/               # o painel (index.html, css, js, img)
@@ -221,7 +223,7 @@ Vídeo de demonstração: [assistir ou baixar (mp4)](https://github.com/mateusme
 |---|---|---|---|
 | Checkpoint 1: Ideação | 19/10 a 30/10 | Problema, base de dados, análise inicial, tecnologias e wireframes | Entregue |
 | Checkpoint 2: Protótipo | 09/11 a 27/11 | Protótipo funcionando, README, prints e vídeo | Entregue |
-| Banca | 07 e 08/12/2026 | Pitch de 5 min e demonstração ao vivo | A fazer |
+| Apresentação final (Top 20) | 08/12/2026, 19h | Pitch de 5 min e demonstração ao vivo ([slides](docs/checkpoint3/)) | Selecionados |
 
 ---
 

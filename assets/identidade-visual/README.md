@@ -51,7 +51,7 @@ São cores de status, separadas das cores da marca. Use apenas nos alertas.
 | Texto, tabelas e filtros | Inter | 400–600 | Corpo do site, legendas, tabelas |
 
 As duas são gratuitas no [Google Fonts](https://fonts.google.com) e estão disponíveis no Canva.
-No Power BI, que não tem essas fontes, use Segoe UI (Semibold nos títulos).
+Onde essas fontes não estiverem instaladas (como nos slides em PowerPoint), use Calibri.
 
 Para o site:
 ```html
@@ -75,7 +75,7 @@ Para o site:
 ```
 
 ## Regras rápidas
-- Usar sempre a mesma paleta no site, Power BI, slides do pitch e vídeo. A banca avalia "aplicada de forma consistente".
+- Usar sempre a mesma paleta no site, nos slides do pitch e no vídeo. A banca avalia "aplicada de forma consistente".
 - Não distorcer o logo nem trocar as cores dele.
 - Fundo escuro → `logo-negativo.svg`.
 - Vermelho, laranja e verde só nos selos de alerta, nunca como cor decorativa.

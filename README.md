@@ -110,13 +110,14 @@ A regressão foi feita sem 2020. Com esse ano no cálculo, o R² do Brasil cai d
 | Tratamento e modelagem | Python (Pandas, NumPy, Scikit-learn) | Regressão por recorte, backtest, projeção 2025–2034 e selos de alerta ([`analysis/`](analysis/)) |
 | Painel web | HTML, CSS, JavaScript e [Chart.js](https://www.chartjs.org/) | As 5 telas, com filtros, gráficos e ranking ([`web/`](web/)) |
 | Hospedagem | GitHub Pages | Deixar o painel online |
-| BI | Microsoft Power BI | Painéis complementares (o grupo ainda está avaliando) |
 | Versionamento e protótipo | Git, GitHub, Draw.io e Canva | Código, documentação e wireframes |
 | Identidade visual | Poppins, Inter e paleta roxa | Guia em [`assets/identidade-visual/`](assets/identidade-visual/) |
 
 Ferramentas de apoio: usamos assistente de IA para apoiar a programação e a revisão dos textos. As decisões do projeto, a escolha dos dados e a validação dos resultados foram feitas pela equipe.
 
 Escolhemos Python porque é o padrão para análise de dados e deixa o cálculo reproduzível, sem número copiado à mão. O site é em HTML, CSS e JavaScript puro para abrir em qualquer navegador, sem instalar nada: quem for usar só precisa do link. O Chart.js é leve e gratuito, e o GitHub Pages hospeda o site de graça direto do repositório.
+
+No começo pensamos em usar o Power BI, mas decidimos fazer tudo no painel web: o gestor abre por um link, sem licença nem conta, inclusive no celular, e o cálculo continua todo em Python, aberto e reproduzível.
 
 Como os dados chegam ao painel:
 ```
@@ -210,7 +211,6 @@ Vídeo de demonstração: [assistir ou baixar (mp4)](https://github.com/mateusme
 │   ├── checkpoint2/   # checklist e roteiro do vídeo do Checkpoint 2
 │   ├── checkpoint3/   # slides e roteiro da apresentação final
 │   └── divisao_de_tarefas.md
-├── powerbi/           # arquivos do Power BI
 ├── web/               # o painel (index.html, css, js, img)
 └── index.html         # redireciona o GitHub Pages para web/
 ```

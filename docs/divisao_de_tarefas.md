@@ -53,15 +53,14 @@ Pasta: [`web/`](../web/)
 - [ ] Tela 2 (Regiões e Perfil): barras por macrorregião, rosca por sexo, destaques de SP/RJ
 - [ ] Gráficos com Chart.js (ou similar) lendo os dados de `data/processed/`
 
-### 3. Portal web: Tela 3 + Power BI: Vinicius Eiji
-Pastas: [`web/`](../web/) e [`powerbi/`](../powerbi/)
+### 3. Portal web: Tela 3: Vinicius Eiji
+Pasta: [`web/`](../web/)
 - [ ] Tela 3 (Alertas): banner de alerta crítico + tabela de risco com selos Crítico / Atenção / Moderado
 - [ ] Regra dos selos documentada (ex.: crescimento/ano e R²)
-- [ ] Painel no Power BI com filtros por região, estado e sexo (salvar `.pbix` em `powerbi/`)
 
 ### 4. Identidade visual, prints e vídeo: Mateus
 Pastas: [`assets/`](../assets/) e [`docs/checkpoint2/`](checkpoint2/)
-- [ ] Logo, paleta de cores e tipografia em `assets/identidade-visual/` (aplicar igual no site e no Power BI)
+- [ ] Logo, paleta de cores e tipografia em `assets/identidade-visual/` (aplicar igual no site e nos slides)
 - [ ] Prints das 3 telas em `assets/prints/`
 - [ ] Vídeo de demonstração (até 3 min) mostrando o fluxo principal; link no README
 - [ ] Roteiro e slides do pitch de 5 min em `docs/checkpoint3/`

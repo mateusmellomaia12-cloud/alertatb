@@ -33,7 +33,7 @@ Depois, abra um Pull Request no GitHub para o `main`. Outra pessoa do grupo revi
 | `data:` | dados e scripts de tratamento |
 | `style:` | visual/CSS sem mudar lógica |
 
-Escopos sugeridos: `web`, `analysis`, `powerbi`, `docs`, `assets`.
+Escopos sugeridos: `web`, `analysis`, `docs`, `assets`.
 
 ## Regras
 - Não subir arquivos gigantes (> 50 MB) nem senhas/tokens.

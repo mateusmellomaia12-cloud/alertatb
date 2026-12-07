@@ -32,7 +32,6 @@ Se a internet falhar na hora, os slides 4 a 6 mostram as mesmas telas do painel,
 - [x] Slides no repositório até 04/12
 - [x] Vídeo de demonstração no repositório
 - [ ] Definir quem fala cada parte
-- [ ] Ensaio cronometrado (até 5 min)
 - [ ] Testar o painel na internet da faculdade
 - [ ] Vídeo e PDF dos slides salvos num pendrive (plano B)
 - [ ] Contribuição de todos os integrantes no GitHub

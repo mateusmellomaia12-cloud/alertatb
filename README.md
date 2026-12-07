@@ -229,13 +229,15 @@ Vídeo de demonstração: [assistir ou baixar (mp4)](https://github.com/mateusme
 
 ## Equipe TechCare Analytics
 
-| Integrante | Responsabilidade |
+Todo mundo participou de todas as etapas, e as decisões do projeto foram tomadas pelo grupo. A tabela mostra quem ficou à frente de cada parte. Os detalhes estão em [`docs/divisao_de_tarefas.md`](docs/divisao_de_tarefas.md).
+
+| Integrante | Frente |
 |---|---|
-| Mateus Figueiró | a definir |
-| Mateus | a definir |
-| Sindclay | a definir |
-| Vinicius Cotrim | a definir |
-| Vinicius Eiji | a definir |
+| Mateus Figueiró | Pesquisa e contexto |
+| Mateus | Desenvolvimento, publicação e documentação |
+| Sindclay | Identidade visual e slides |
+| Vinicius Cotrim | Roteiro, vídeo e pitch |
+| Vinicius Eiji | Análise e validação dos dados |
 
 Para contribuir, veja o [CONTRIBUTING.md](CONTRIBUTING.md).
 

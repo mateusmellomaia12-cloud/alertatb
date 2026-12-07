@@ -1,27 +1,45 @@
 # Divisão de tarefas: TechCare Analytics
 
-> Proposta inicial: a equipe pode trocar os nomes entre as frentes. O importante é que todo mundo faça commits com a própria conta do GitHub, porque a banca avalia a "contribuição visível de todos os integrantes".
+Todo mundo participou de todas as etapas do projeto, e as decisões (o problema, as fontes de dados, a retirada de 2020, a correção da base, o formato do painel) foram tomadas pelo grupo. A divisão abaixo mostra quem ficou à frente de cada parte.
+
+## Frentes
+
+### Desenvolvimento e publicação: Mateus
+- Scripts em Python que baixam os dados do DATASUS e do IBGE e fazem os modelos ([`analysis/`](../analysis/))
+- Site com as 5 telas, os gráficos e o mapa dos estados ([`web/`](../web/))
+- Publicação no GitHub Pages
+- Organização do repositório e commits
+- Publicação do vídeo do Checkpoint 2 no GitHub
+
+### 1. Pesquisa e contexto: Matheus Figueiró
+- Levantamento sobre a tuberculose no Brasil: meta da OMS, fatores de risco e abandono do tratamento
+- Escolha das fontes (DATASUS e IBGE) e ligação do projeto com o ODS 3
+
+### 2. Análise e validação dos dados: Vinicius Eiji
+- Conferência dos números da base e dos erros de digitação corrigidos
+- Leitura e validação dos resultados: retirada de 2020, regressão, R², backtest, curva ROC e teste KS
+
+### 3. Identidade visual e slides: Sindclay
+- Nome, logo, paleta de cores e visual do painel ([`assets/identidade-visual/`](../assets/identidade-visual/))
+- Slides da apresentação final ([`docs/checkpoint3/`](checkpoint3/))
+
+### 4. Roteiro, vídeo e pitch: Vinicius Cotrim
+- Roteiro do vídeo do Checkpoint 2 ([`docs/checkpoint2/roteiro_video.md`](checkpoint2/roteiro_video.md))
+- Roteiro dos 5 minutos de apresentação e divisão das falas
+
+### 5. Documentação e checkpoints: Mateus
+- Documento do Checkpoint 1 e versão revisada ([`docs/checkpoint1/`](checkpoint1/))
+- README, checklists dos checkpoints e registro da evolução do projeto
+- Contato com o professor mentor
 
 ## Prazos
 
 | Data | Entrega |
 |---|---|
-| 27/11 | Checkpoint 2: protótipo funcional + GitHub atualizado + vídeo de até 3 min |
-| 07–08/12 | Banca: pitch de 5 min + projeto rodando ao vivo |
+| 27/11 | Checkpoint 2: protótipo funcional, GitHub atualizado e vídeo |
+| 08/12, 19h | Apresentação final (Top 20): pitch de 5 min e projeto rodando ao vivo |
 
-## Como somos avaliados
-
-Checkpoint 2
-
-| Critério | Peso |
-|---|---|
-| Protótipo funcional | 35% |
-| Qualidade técnica | 20% |
-| Documentação no GitHub | 20% |
-| Vídeo de demonstração | 15% |
-| Evolução desde o CP1 | 10% |
-
-Banca final
+## Como somos avaliados na banca final
 
 | Critério | Peso |
 |---|---|
@@ -29,52 +47,3 @@ Banca final
 | Pitch | 30% |
 | Repositório final | 20% |
 | Ideia bem definida | 15% |
-
-Nota final: projeto completo = 7 · Top 20 = 8 · Top 10 = 9 · Top 3 = 10
-
-O projeto vale 40% da N2 de todas as disciplinas presenciais.
-
----
-
-## Frentes de trabalho
-
-### 1. Dados e modelagem (Python): Sindclay
-Pasta: [`analysis/`](../analysis/)
-- [ ] Script que lê `data/raw/Analise_Tuberculose.xlsx` (ou o CSV em `data/processed/`) com Pandas
-- [ ] Estatística descritiva e matriz de correlação
-- [ ] Regressão linear (Scikit-learn) por recorte, com coeficiente, R² e projeção 2025–2034
-- [ ] Exportar `data/processed/dados_painel.json` para o portal web consumir
-- [ ] Preencher `analysis/requirements.txt`
-
-### 2. Portal web: Telas 1 e 2: Vinicius Cotrim
-Pasta: [`web/`](../web/)
-- [ ] Estrutura do site (`index.html`, `css/`, `js/`) e navegação entre as 3 telas
-- [ ] Tela 1 (Visão Geral): cards de KPI + gráfico de linha histórico/projeção + filtros
-- [ ] Tela 2 (Regiões e Perfil): barras por macrorregião, rosca por sexo, destaques de SP/RJ
-- [ ] Gráficos com Chart.js (ou similar) lendo os dados de `data/processed/`
-
-### 3. Portal web: Tela 3: Vinicius Eiji
-Pasta: [`web/`](../web/)
-- [ ] Tela 3 (Alertas): banner de alerta crítico + tabela de risco com selos Crítico / Atenção / Moderado
-- [ ] Regra dos selos documentada (ex.: crescimento/ano e R²)
-
-### 4. Identidade visual, prints e vídeo: Mateus
-Pastas: [`assets/`](../assets/) e [`docs/checkpoint2/`](checkpoint2/)
-- [ ] Logo, paleta de cores e tipografia em `assets/identidade-visual/` (aplicar igual no site e nos slides)
-- [ ] Prints das 3 telas em `assets/prints/`
-- [ ] Vídeo de demonstração (até 3 min) mostrando o fluxo principal; link no README
-- [ ] Roteiro e slides do pitch de 5 min em `docs/checkpoint3/`
-
-### 5. Coordenação, README e integração: Mateus Figueiró
-- [ ] Gerenciar o repositório, revisar e aceitar os Pull Requests
-- [ ] Manter o `README.md` completo (descrição, como executar, prints, tecnologias, vídeo)
-- [ ] Integrar dados + web e garantir que tudo roda seguindo o README do zero
-- [ ] Registrar em `docs/checkpoint2/` os retornos do Professor Mentor e o que mudou desde o CP1
-- [ ] Ensaiar o pitch com o grupo
-
----
-
-## Fluxo principal que precisa funcionar ao vivo
-1. Abrir o AlertaTB e ver os KPIs nacionais.
-2. Filtrar por região/sexo e ver o gráfico histórico + projeção atualizar.
-3. Ir para a Tela de Alertas e ver as regiões classificadas por risco.

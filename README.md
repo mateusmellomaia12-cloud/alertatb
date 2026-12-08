@@ -19,11 +19,11 @@ Mais de 110 mil pessoas são diagnosticadas com tuberculose por ano no Brasil. �
 O AlertaTB junta esses dados num painel que mostra onde a doença está crescendo mais rápido e quantos casos devem aparecer nos próximos dez anos. A ideia é que uma secretaria de saúde consiga se planejar antes (comprar testes e remédios, reforçar equipes, direcionar campanhas).
 
 ### Diferencial
-- Além do histórico, o painel projeta os casos de 2025 a 2034 por região, estado e sexo.
-- Cada recorte recebe um selo de alerta (Crítico, Atenção ou Moderado) calculado pela velocidade e pela consistência do crescimento.
-- O R² e o erro do modelo ficam visíveis, para dar uma noção de quanto confiar em cada projeção.
-- Só usamos dados públicos e oficiais (DATASUS e IBGE), e todo o cálculo está em Python neste repositório.
-- A leitura é rápida, pensada para quem toma decisão e não necessariamente entende de estatística.
+- Além do histórico, o painel projeta os casos de 2025 a 2034 por região, estado e sexo. 
+- Cada recorte recebe um selo de alerta (Crítico, Atenção ou Moderado) calculado pela velocidade e pela consistência do crescimento. 
+- O R² e o erro do modelo ficam visíveis, para dar uma noção de quanto confiar em cada projeção. 
+- Só usamos dados públicos e oficiais (DATASUS e IBGE), e todo o cálculo está em Python neste repositório. 
+- A leitura é rápida, pensada para quem toma decisão e não necessariamente entende de estatística. 
 
 ---
 
